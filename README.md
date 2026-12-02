@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Tunahan Arslan
 
-<!--
-**Tunahan-Arslan/Tunahan-Arslan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Engineering graduate (2026) from Gaziantep Islam Science and Technology University, looking for a software developer role. Open to remote work.
 
-Here are some ideas to get you started:
+## What I work with
+- C#, ASP.NET MVC, MS SQL
+- JavaScript, HTML
+- Lua (FiveM resources)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Open-source FiveM resources (Kipchak Studios)
+- [Police Radar](https://github.com/KipchakStudios/kipchak_radar): patrol radar, plate reader and speed gun
+- [Crime Scene Kit](https://github.com/KipchakStudios/kipchak_crimescene): evidence markers, police tape and scene props
+- [Sobriety Test](https://github.com/KipchakStudios/kipchak_sobriety): breathalyzer and drug test
+
+## Academic work
+- TÜBİTAK 2209-A funded team project: a communication platform for universities (front end and testing)
+- Co-author of the conference paper on that project, NSET-2025 (March 2025)
+
+## Contact
+- LinkedIn: https://linkedin.com/in/tunahan-arslan
+- Email: arslantunahan.dev@gmail.com
